@@ -1,0 +1,203 @@
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.3rem;
+}
+
+.container{
+    width: 80%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+nav{
+    background-color: #2E323F;
+}
+
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+
+nav li a {
+  display: block;
+  color: #ffffff;
+  padding: 15px;
+  text-decoration: none;
+}
+
+nav li a:hover {
+  background-color: #6F737F;
+  color: white;
+}
+
+nav li a.active {
+  background-color: #A59678;
+  color: white;
+}
+
+.flex-nav{
+    display: flex;
+    justify-content: flex-end;
+
+}
+
+.logo{
+    width: 64px;
+    
+}
+
+.col-header{
+    display:flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.col-header p{
+    padding-left: 10px;
+}
+
+
+.skola{
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+    max-width: 1100px;
+
+}
+
+.header{
+    background-color: darkblue;
+    color: antiquewhite;
+    padding: 1em 0;
+}
+
+.two-column{
+    background-color: #A59678;
+    padding: 15px;
+}
+
+.twotwo{
+    display: flex;
+}
+
+.sedamdeset{
+    width: 70%;
+    padding: 10px;
+    background-color: #A59678;
+    margin-left: 10px;
+}
+
+.sedamdeset span{
+    display: inline-block;
+    padding: 3px;
+    background-color: #3B4050;
+    color: #ffffff;
+    border-radius: 2px;
+}
+
+.sedamdeset p{
+    font-size: 13px;
+}
+
+.trideset{
+    width: 30%;
+    padding: 10px;
+    background-color: #3B4050;
+    align-self: flex-start;
+    color: #ffffff;
+    text-align: center;
+}
+
+.col-footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #2E323F;
+    margin-top: 10px;
+    color: #ffffff;
+}
+
+.studijskiprogrami ul{
+    padding: 10px 15px;
+}
+
+.studijskiprogrami ul ul{
+    list-style-type: square;
+}
+
+.studijskiprogrami ul ul ul {
+  list-style-type: decimal; /* ili circle, disc, none, ... */
+}
+table {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 10px;
+}
+
+td, th {
+  border: 1px solid #6F737F;
+  padding: 8px;
+}
+
+tr:nth-child(even){background-color: #ffffff;}
+
+
+th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: left;
+  background-color: #3B4050;
+  color: white;
+}
+
+
+section form{
+    margin-top: 10px;
+}
+
+form {
+  border-radius: 5px;
+  background-color: #3B4050;
+  padding: 20px;
+  color: #ffffff;
+}
+
+label {display: block;}
+
+input[type=text], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: #A59678;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #6F737F;
+}
+.onama h2{
+    color: #6F737F;
+}
